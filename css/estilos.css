@@ -1,0 +1,303 @@
+/* Tipografía elegante + festiva */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+  --primary: #B91C1C; /* Rojo cultural */
+  --secondary: #16295e; /* Azul profundo */
+  --accent: #FBBF24; /* Dorado */
+  --neutral-light: #FFFAF0; /* Beige cálido */
+  --neutral-dark: #111827;
+  --neutral: #E5E7EB;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--neutral-light);
+  color: var(--neutral-dark);
+  line-height: 1.7;
+  padding: 20px;
+  background-image: radial-gradient(rgba(185,28,28,0.05) 1px, transparent 1px);
+  background-size: 25px 25px; /* patrón sutil */
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 50px 0;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+header::after {
+  content: "ABC";
+  font-size: 8rem;
+  font-weight: 700;
+  color: rgba(255,255,255,0.08);
+  position: absolute;
+  bottom: -30px;
+  right: 20px;
+  transform: rotate(-15deg);
+}
+
+header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--accent);
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+}
+
+header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* NAV */
+.menu {
+  background: white;
+  border-bottom: 3px solid var(--accent);
+  padding: 15px 0;
+}
+
+.menu ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 30px;
+}
+
+.menu a {
+  text-decoration: none;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  color: var(--secondary);
+  transition: color 0.3s;
+}
+
+.menu a:hover {
+  color: var(--primary);
+}
+
+/* MAIN */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+section {
+  margin-bottom: 50px;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  border: 2px dashed var(--accent);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  animation: fadeIn 1s ease;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  color: var(--primary);
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+  position: relative;
+  text-align: center; /* 🔹 Centra el texto */
+}
+
+
+h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: var(--accent);
+  margin: 5px auto 0; /* 🔹 auto = centra horizontalmente */
+  border-radius: 2px;
+}
+
+/* BOTONES */
+button {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 4px 12px rgba(185,28,28,0.3);
+  background-color: var(--secondary);
+}
+/* TABLAS */
+.tabla-responsiva {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  border: 2px solid var(--secondary);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+th, td {
+  border: 1px solid var(--neutral);
+  padding: 14px;
+  text-align: left;
+  font-size: 1rem;
+}
+
+th {
+  background: var(--secondary);
+  color: white;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+tr:nth-child(even) {
+  background-color: rgba(251,191,36,0.1); /* Dorado sutil */
+}
+
+tr:hover {
+  background-color: rgba(185,28,28,0.08); /* Rojo suave al hover */
+  transition: background 0.3s;
+}
+
+/* CONTENEDORES */
+.contenedor-galeria,
+.contenedor-libros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  animation: fadeIn 1s ease;
+}
+
+/* TARJETAS DE LA GALERÍA */
+.contenedor-galeria a {
+  position: relative;
+  display: block;
+  width: 220px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.4s ease, box-shadow 0.3s ease;
+}
+
+.contenedor-galeria img {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+}
+
+/* Overlay con título */
+.contenedor-galeria a p {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  padding: 12px;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.contenedor-galeria a:hover {
+  transform: translateY(-8px) rotate(-1deg) scale(1.05);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.contenedor-galeria a:hover p {
+  opacity: 1;
+}
+
+/* LIBROS - TARJETAS MÁS COMPLETAS */
+.libro {
+  padding: 18px;
+  width: 250px;
+  border-radius: 15px;
+  background: #fff;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.libro img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.libro:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  border-color: var(--accent);
+}
+
+.libro h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  color: var(--primary);
+}
+
+.libro p {
+  font-size: 0.95rem;
+  color: #444;
+}
+
+/* Autor redondo */
+.libro .autor {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto;
+  border: 2px solid var(--accent);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+footer {
+  display: flex;
+  flex-direction: column;   /* 🔹 Elementos en columna */
+  justify-content: center;
+  align-items: center;
+  gap: 10px;                /* 🔹 Espacio entre botón y texto */
+  padding: 20px;
+  text-align: center;
+}
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--secondary);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.6s ease;
+  font-weight: 500;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  z-index: 1000;
+}
+
+.toast.show {
+  opacity: 1;
+}
