@@ -1,11 +1,10 @@
-/* Tipografía elegante + festiva */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap');
 
 :root {
-  --primary: #B91C1C; /* Rojo cultural */
-  --secondary: #16295e; /* Azul profundo */
-  --accent: #FBBF24; /* Dorado */
-  --neutral-light: #FFFAF0; /* Beige cálido */
+  --primary: #B91C1C; 
+  --secondary: #16295e; 
+  --accent: #FBBF24; 
+  --neutral-light: #FFFAF0; 
   --neutral-dark: #111827;
   --neutral: #E5E7EB;
 }
@@ -23,7 +22,7 @@ body {
   line-height: 1.7;
   padding: 20px;
   background-image: radial-gradient(rgba(185,28,28,0.05) 1px, transparent 1px);
-  background-size: 25px 25px; /* patrón sutil */
+  background-size: 25px 25px; 
 }
 
 /* HEADER */
@@ -109,7 +108,7 @@ h2 {
   margin-bottom: 20px;
   font-size: 1.8rem;
   position: relative;
-  text-align: center; /* 🔹 Centra el texto */
+  text-align: center; 
 }
 
 
@@ -119,7 +118,7 @@ h2::after {
   width: 80px;
   height: 4px;
   background: var(--accent);
-  margin: 5px auto 0; /* 🔹 auto = centra horizontalmente */
+  margin: 5px auto 0;
   border-radius: 2px;
 }
 
@@ -140,6 +139,7 @@ button:hover {
   box-shadow: 0 4px 12px rgba(185,28,28,0.3);
   background-color: var(--secondary);
 }
+
 /* TABLAS */
 .tabla-responsiva {
   overflow-x: auto;
@@ -169,11 +169,11 @@ th {
 }
 
 tr:nth-child(even) {
-  background-color: rgba(251,191,36,0.1); /* Dorado sutil */
+  background-color: rgba(251,191,36,0.1); 
 }
 
 tr:hover {
-  background-color: rgba(185,28,28,0.08); /* Rojo suave al hover */
+  background-color: rgba(185,28,28,0.08); 
   transition: background 0.3s;
 }
 
@@ -204,7 +204,7 @@ tr:hover {
   border-radius: 12px;
 }
 
-/* Overlay con título */
+
 .contenedor-galeria a p {
   position: absolute;
   bottom: 0;
@@ -228,7 +228,6 @@ tr:hover {
   opacity: 1;
 }
 
-/* LIBROS - TARJETAS MÁS COMPLETAS */
 .libro {
   padding: 18px;
   width: 250px;
@@ -263,7 +262,6 @@ tr:hover {
   color: #444;
 }
 
-/* Autor redondo */
 .libro .autor {
   width: 60px;
   height: 60px;
@@ -275,10 +273,10 @@ tr:hover {
 }
 footer {
   display: flex;
-  flex-direction: column;   /* 🔹 Elementos en columna */
+  flex-direction: column;  
   justify-content: center;
   align-items: center;
-  gap: 10px;                /* 🔹 Espacio entre botón y texto */
+  gap: 10px;               
   padding: 20px;
   text-align: center;
 }

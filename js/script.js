@@ -1,4 +1,4 @@
-// Mostrar mensaje de bienvenida como toast
+// muestra mensaje de bienvenida como toast
 document.addEventListener('DOMContentLoaded', () => {
   const toast = document.createElement('div');
   toast.className = 'toast';
@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
   setTimeout(() => toast.classList.add('show'), 200);
   setTimeout(() => toast.classList.remove('show'), 4000);
 
-  // Mostrar dato curioso
+  // muestra dato curioso
   const btnCurioso = document.getElementById('datoCuriosoBtn');
   if (btnCurioso) {
     btnCurioso.addEventListener('click', () => {
@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Cambiar fondo
+  // cambia fondo
   const botonFondo = document.getElementById('cambiarFondo');
   if (botonFondo) {
     botonFondo.addEventListener('click', () => {
